@@ -1,65 +1,88 @@
-# Hello, I'm Kittitad Promwan (Bank)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Kittitad%20Promwan%20(Bank)&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full-Stack%20Developer%20%E2%80%A2%20Bangkok%2C%20Thailand&descAlignY=55&descSize=14" width="100%" />
 
-## About Me
-Passionate Full-Stack Developer with expertise in building scalable web applications from concept to deployment. I specialize in modern JavaScript frameworks and have a proven track record of delivering user friendly solutions. Currently seeking opportunities to contribute to innovative projects while continuing to grow as a developer.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+React+%C2%B7+Vue+%C2%B7+NestJS;Designing+clean%2C+scalable+APIs;Shipping+with+Docker+%2B+CI%2FCD;Keep+learning+%7C+Keep+building." alt="Typing SVG" />
+</p>
 
-- **Full-Stack Expertise**: Proficient in both frontend and backend development
-- **Team Collaboration**: Experienced with Agile, Scrum methodologies
-- **Continuous Learning**: Always exploring new technologies
+<p align="center">
+  <a href="https://kittipr.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kittitad-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:kittitach.pro@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=kittiBank&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" />
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Full-Stack Developer based in Bangkok, Thailand. I build web applications end to end, from the user interface and API design to the database schema and deployment.
+
+I care about code that stays easy to maintain as a project grows: clear module boundaries, typed contracts between frontend and backend, and tests where they matter. I'm comfortable owning the delivery pipeline with Docker and CI/CD, and I've worked in Agile/Scrum teams turning business requirements into working software.
+
+Right now I'm building LLM-powered backend APIs and going deeper into DevOps and cloud infrastructure.
+
+---
 
 ## 🛠️ Tech Stack
 
-### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+| Area | Stack |
+|:--|:--|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,vue,ts,js,tailwind,vite,html,css&theme=dark" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,graphql,python&theme=dark" /> |
+| **Database & Cache** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" /> |
+| **DevOps & CI/CD** | <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,bash&theme=dark" /> |
+| **Cloud & Infra** | <img src="https://skillicons.dev/icons?i=aws,gcp,vercel,cloudflare&theme=dark" /> |
+| **Testing & Tools** | <img src="https://skillicons.dev/icons?i=jest,git,github,postman,vscode,figma&theme=dark" /> |
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-
-### Database
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Tools & Workflow
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
-
-**Additional**: Docker, REST API, JWT Authentication, Jasper Report, Crystal Report, Agile/Scrum
-
+<p>
+  <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT%20Auth-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
+  <img src="https://img.shields.io/badge/Jasper%20Report-CC0000?style=flat-square" />
+  <img src="https://img.shields.io/badge/Crystal%20Report-5C2D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agile%20%2F%20Scrum-6DB33F?style=flat-square&logo=jira&logoColor=white" />
+</p>
 
 ---
 
 ## 📁 Featured Projects
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [Order Management App](https://github.com/kittiBank/order-manage-web) | Web application for order management system | React, Tailwind, NestJS |
-| [Music Playlist App](https://github.com/kittiBank/musicPlayList) | A fully functional music playlist application via Deezer API| Vue3, NestJS, Deezer API |
-| [E-Commerce App](https://github.com/kittiBank/ecomerce_workshop) | A fullstack e-commerce webapp with productlist, user login, CRUD operations | React, Express, JWT |
-
-
----
-
-## GitHub Stats
-
-![Bank's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=kittiBank&show_icons=true)
-
-![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kittiBank&layout=compact)
-
-<!-- ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=kittiBank&show_icons=true&theme=github_dark) -->
-
-<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kittiBank&layout=compact&theme=github_dark) -->
+| Project | Description | Tech Stack |
+|:--|:--|:--|
+| [order-manage-web](https://github.com/kittiBank/order-manage-web) | A web application for order management system | React, Tailwind, NestJS |
+| [musicPlayList](https://github.com/kittiBank/musicPlayList) | Music playlist app using the Deezer API | Vue 3, NestJS |
+| [product-management](https://github.com/kittiBank/product-management) | Product management CRUD dashboard | Vue |
+| [quiz-app](https://github.com/kittiBank/quiz-app) | Interactive quiz app with scoring | TypeScript |
 
 ---
 
-## Let's Connect!
-- E-mail: [kittitach.pro@gmail.com](mailto:kittitach.pro@gmail.com)
-- LinkedIn: [linkedin.com/in/kittitad-dev](https://www.linkedin.com/in/kittitad-dev/)
-- Portfolio: [kittipr.vercel.app](https://kittipr.vercel.app/)
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=kittiBank&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kittiBank&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kittiBank&theme=tokyonight&hide_border=true&background=0d1117" />
+</p>
+
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kittiBank/kittiBank/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kittiBank/kittiBank/output/github-snake.svg" />
+  <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/kittiBank/kittiBank/output/github-snake.svg" />
+</picture>
+
+---
+
+## 📫 Let's Connect
+
+Open to **full-stack / backend roles** and interesting collaborations.
+
+- **E-mail:** [kittitach.pro@gmail.com](mailto:kittitach.pro@gmail.com)
+- **LinkedIn:** [linkedin.com/in/kittitad-dev](https://www.linkedin.com/in/kittitad-dev/)
+- **Portfolio:** [kittipr.vercel.app](https://kittipr.vercel.app/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=80&section=footer" width="100%" />
