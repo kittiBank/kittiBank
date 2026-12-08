@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Kittitad%20Promwan%20(Bank)&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=32&desc=Full-Stack%20Developer%20%E2%80%A2%20Bangkok%2C%20Thailand&descAlignY=55&descSize=14" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+React+%C2%B7+Vue+%C2%B7+NestJS;Designing+clean%2C+scalable+APIs;Shipping+with+Docker+%2B+CI%2FCD;Keep+learning+%7C+Keep+building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=600&lines=Full-Stack+Developer+from+Bangkok;Building+with+React+Vue+and+NestJS;Designing+clean+and+scalable+APIs;Shipping+with+Docker+and+GitHub+Actions;Keep+learning.+Keep+building." alt="Typing SVG" />
 </p>
 
 <p align="center">
