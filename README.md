@@ -63,18 +63,6 @@ Right now I'm building LLM-powered backend APIs and going deeper into DevOps and
   <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kittiBank&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kittiBank&theme=tokyonight&hide_border=true&background=0d1117" />
-</p>
-
-### 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kittiBank/kittiBank/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kittiBank/kittiBank/output/github-snake.svg" />
-  <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/kittiBank/kittiBank/output/github-snake.svg" />
-</picture>
-
 ---
 
 ## 📫 Let's Connect
